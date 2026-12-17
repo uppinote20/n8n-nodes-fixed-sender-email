@@ -56,6 +56,6 @@
 		"n8n-workflow": "*"
 	},
 	"dependencies": {
-		"nodemailer": "^7.0.10"
+		"nodemailer": "^10.1.4"
 	}
 }
